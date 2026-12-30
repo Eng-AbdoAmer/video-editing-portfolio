@@ -1,3 +1,5 @@
+![Video Editing Portfolio Cover](video-editing-portfolio-cover.png)
+
 # Video Editing Portfolio — Automotive & Social Media
 
 معرض أعمال مونتاج وموشن جرافيك لفيديوهات إعلانية عمودية للسيارات والسوشيال ميديا: عروض تشكيلات جديدة، تقسيط عبر البنوك، شحن داخل السعودية، وبوسترات ثلاثية الأبعاد، بنصوص متحركة وشعارات ماركات وبنوك.
